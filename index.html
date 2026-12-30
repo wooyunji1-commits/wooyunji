@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>카페 우 | Cafe Woo</title>
+  <meta name="description" content="일상 속 작은 쉼표, 스페셜티 커피와 공간이 어우러진 카페 우의 공식 홈페이지입니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 헤더 / 내비게이션 -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-en">Cafe Woo</span>
+        <span class="logo-kr">카페 우</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">소개</a></li>
+          <li><a href="#projects" class="nav-link">프로젝트</a></li>
+          <li><a href="#sns" class="nav-link">SNS</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 히어로 섹션 -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <img
+        src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=80"
+        alt="따뜻한 분위기의 카페 우 커피 테이블"
+        class="hero-bg"
+      />
+      <div class="container hero-content">
+        <p class="hero-eyebrow">Specialty Coffee &amp; Warm Space</p>
+        <h1 class="hero-title">일상 속 따뜻한 쉼표,<br />카페 우</h1>
+        <p class="hero-desc">
+          정성스럽게 로스팅한 한 잔의 커피와 계절의 온기를 담은 디저트.<br class="br-pc" />
+          오늘 하루, 가장 편안한 순간을 카페 우에서 만나보세요.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+          <a href="#about" class="btn btn-outline">카페 우 소개</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 소개 섹션 -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-image-wrap reveal">
+          <img
+            src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1000&q=80"
+            alt="라떼 아트가 담긴 커피 잔"
+            class="about-image"
+          />
+          <div class="about-badge">
+            <span class="badge-title">Since 2026</span>
+            <span class="badge-sub">Small Batch Roasting</span>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <p class="section-label">About Us</p>
+          <h2 class="section-title">커피 한 잔에 담긴<br />온기와 이야기의 공간</h2>
+          <p class="about-text">
+            <strong>카페 우(Cafe Woo)</strong>는 ‘우리들의 따뜻한 우연’이라는 의미를 담아 시작된
+            로컬 스페셜티 카페입니다. 매주 소량 로스팅한 신선한 원두를 사용하고,
+            계절마다 달라지는 로컬 식재료로 디저트와 시그니처 음료를 직접 만듭니다.
+          </p>
+          <p class="about-text">
+            바쁜 일상 속에서 잠시 숨을 고르고, 좋은 사람들과 대화를 나누거나
+            혼자만의 사색에 잠길 수 있는 편안한 공간을 지향합니다.
+          </p>
+
+          <div class="about-features">
+            <div class="feature-item">
+              <span class="feature-num">01</span>
+              <div>
+                <h3>직접 로스팅</h3>
+                <p>산미와 고소함의 균형을 맞춘 하우스 블렌드</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-num">02</span>
+              <div>
+                <h3>수제 디저트</h3>
+                <p>매일 아침 매장에서 굽는 구움과자와 케이크</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-num">03</span>
+              <div>
+                <h3>열린 공간</h3>
+                <p>전시, 북토크, 원데이 클래스가 열리는 커뮤니티</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 프로젝트 섹션 (3개) -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">Projects</p>
+          <h2 class="section-title">카페 우가 만들어가는 프로젝트</h2>
+          <p class="section-desc">
+            단순한 카페를 넘어, 커피와 사람, 지역을 잇는 3가지 프로젝트를 소개합니다.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <!-- 프로젝트 1 -->
+          <article class="project-card reveal">
+            <div class="project-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=900&q=80"
+                alt="스페셜티 원두 로스팅"
+                class="project-img"
+              />
+              <span class="project-tag">Project 01</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">계절 로스팅 아카이브</h3>
+              <p class="project-text">
+                봄·여름·가을·겨울 각 계절의 무드에 맞춘 싱글 오리진 원두를 큐레이션하고,
+                추출 레시피 카드와 함께 선보이는 시즌 한정 원두 프로젝트입니다.
+              </p>
+              <button class="project-detail-btn" data-project="1">자세히 보기 →</button>
+            </div>
+          </article>
+
+          <!-- 프로젝트 2 -->
+          <article class="project-card reveal">
+            <div class="project-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80"
+                alt="핸드드립 커피 클래스"
+                class="project-img"
+              />
+              <span class="project-tag">Project 02</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">주말 핸드드립 &amp; 테이스팅</h3>
+              <p class="project-text">
+                커피를 처음 접하는 분들도 쉽게 즐길 수 있는 소규모 원데이 클래스입니다.
+                원두 향미 느끼기부터 집에서 즐기는 브루잉 팁까지 함께 나눕니다.
+              </p>
+              <button class="project-detail-btn" data-project="2">자세히 보기 →</button>
+            </div>
+          </article>
+
+          <!-- 프로젝트 3 -->
+          <article class="project-card reveal">
+            <div class="project-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80"
+                alt="아늑한 카페 우 공간과 전시"
+                class="project-img"
+              />
+              <span class="project-tag">Project 03</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">동네 작가 미니 갤러리</h3>
+              <p class="project-text">
+                카페 우의 한쪽 벽면을 지역 일러스트레이터와 사진작가의 작품으로 채웁니다.
+                커피와 함께 일상의 예술을 가까이에서 만날 수 있습니다.
+              </p>
+              <button class="project-detail-btn" data-project="3">자세히 보기 →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SNS 링크 섹션 -->
+    <section class="section sns" id="sns">
+      <div class="container">
+        <div class="sns-box reveal">
+          <p class="section-label">Connect</p>
+          <h2 class="section-title">카페 우의 소식을 만나보세요</h2>
+          <p class="sns-desc">
+            시즌 메뉴 출시, 주말 클래스 일정, 갤러리 전시 소식을 가장 먼저 전해드립니다.
+          </p>
+
+          <div class="sns-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="sns-card">
+              <span class="sns-icon" aria-hidden="true">IG</span>
+              <div class="sns-info">
+                <strong>Instagram</strong>
+                <span>@cafe.woo.official</span>
+              </div>
+              <span class="sns-arrow">↗</span>
+            </a>
+
+            <a href="https://blog.naver.com" target="_blank" rel="noopener noreferrer" class="sns-card">
+              <span class="sns-icon" aria-hidden="true">BL</span>
+              <div class="sns-info">
+                <strong>Blog</strong>
+                <span>로스팅 노트 &amp; 공간 기록</span>
+              </div>
+              <span class="sns-arrow">↗</span>
+            </a>
+
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="sns-card">
+              <span class="sns-icon" aria-hidden="true">YT</span>
+              <div class="sns-info">
+                <strong>YouTube</strong>
+                <span>홈카페 레시피 &amp; 브이로그</span>
+              </div>
+              <span class="sns-arrow">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-en">Cafe Woo</span>
+        <span class="footer-copy">© 2026 카페 우 (Cafe Woo). All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#about">소개</a>
+        <a href="#projects">프로젝트</a>
+        <a href="#sns">SNS</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 프로젝트 상세 모달 -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal">
+      <button class="modal-close" id="modalClose" aria-label="닫기">&times;</button>
+      <img id="modalImg" src="" alt="" class="modal-img" />
+      <div class="modal-content">
+        <span id="modalTag" class="project-tag modal-tag"></span>
+        <h3 id="modalTitle" class="modal-title"></h3>
+        <p id="modalDesc" class="modal-desc"></p>
+        <ul id="modalPoints" class="modal-points"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
